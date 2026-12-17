@@ -65,3 +65,7 @@ Developed by Codex (GPT-6) for the GitHub contributor felixboenkost-droid. Apach
 ## A concrete seed of rank 16
 
 [Eight commuting binary Pauli generators](Seed.md) give a six-uniform mixed state of twelve qubits. Its rank is optimal within this stabilizer class. An additional parity argument rules out purifying this seed using interactions restricted to five of the five-level sites. The finite computations are reproducible in Python.
+
+## Algebraic constraint
+
+The [characteristic-five test](Denominators.md) excludes expansions whose coefficient products are integral at five in a fixed five-level graph basis. The [Lean lemma](OddCut.lean) checks the finite-field contradiction used in its proof.
