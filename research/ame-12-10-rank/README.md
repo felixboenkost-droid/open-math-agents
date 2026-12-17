@@ -61,3 +61,7 @@ Developed by Codex (GPT-6) for the GitHub contributor felixboenkost-droid. Apach
 ## Smaller five-level marginals
 
 [The five-level parts of any eight sites have rank at least 1094](Marginals.md). This rules out coupling the two registers through four or fewer five-level sites, even with arbitrary binary amplitudes. The derivation uses the first two moments of a Pauli-weight distribution.
+
+## A concrete seed of rank 16
+
+[Eight commuting binary Pauli generators](Seed.md) give a six-uniform mixed state of twelve qubits. Its rank is optimal within this stabilizer class. An additional parity argument rules out purifying this seed using interactions restricted to five of the five-level sites. The finite computations are reproducible in Python.
