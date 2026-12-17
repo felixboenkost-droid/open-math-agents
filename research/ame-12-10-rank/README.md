@@ -69,3 +69,7 @@ Developed by Codex (GPT-6) for the GitHub contributor felixboenkost-droid. Apach
 ## Algebraic constraint
 
 The [characteristic-five test](Denominators.md) excludes expansions whose coefficient products are integral at five in a fixed five-level graph basis. The [Lean lemma](OddCut.lean) checks the finite-field contradiction used in its proof.
+
+## Testing a specific coupling
+
+[An exact Fourier test](Plane.md) rules out pairing this seed with one specified 25-dimensional graph subspace, even with arbitrary complex amplitudes. A second argument in the same note excludes assigning a single quinary graph label to each logical computational basis vector for any perfect quinary graph.
