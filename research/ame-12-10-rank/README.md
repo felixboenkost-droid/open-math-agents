@@ -57,3 +57,7 @@ Developed by Codex (GPT-6) for the GitHub contributor felixboenkost-droid. Apach
 ## A separate graph-basis restriction
 
 [At least 26 occupied vectors in a particular binary graph basis](GraphSupport.md) gives a stronger support bound for a specific basis. That proof uses an exhaustive C++ calculation. The quinary vectors in this expansion can be arbitrary.
+
+## Smaller five-level marginals
+
+[The five-level parts of any eight sites have rank at least 1094](Marginals.md). This rules out coupling the two registers through four or fewer five-level sites, even with arbitrary binary amplitudes. The derivation uses the first two moments of a Pauli-weight distribution.
