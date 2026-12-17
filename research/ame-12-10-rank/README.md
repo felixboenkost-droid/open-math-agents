@@ -73,3 +73,7 @@ The [characteristic-five test](Denominators.md) excludes expansions whose coeffi
 ## Testing a specific coupling
 
 [An exact Fourier test](Plane.md) rules out pairing this seed with one specified 25-dimensional graph subspace, even with arbitrary complex amplitudes. A second argument in the same note excludes assigning a single quinary graph label to each logical computational basis vector for any perfect quinary graph.
+
+## Exhausting a family of graph subspaces
+
+[All 10,172,526 affine directions over the field of order 25](Lines.md) are ruled out for the specified binary code, five-level graph and ordering of sites. The proof allows arbitrary complex amplitudes.
