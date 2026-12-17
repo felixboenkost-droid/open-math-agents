@@ -53,3 +53,7 @@ Lean checked both `TenLevel.ame_12_10_restriction` and `TenLevel.ame_12_10_branc
 For context, see [Rains, Quantum shadow enumerators](https://arxiv.org/abs/quant-ph/9611001) and [Pandya, Absolutely maximally entangled states in composite dimensions beyond product constructions](https://arxiv.org/abs/2612.00509). This note makes no priority claim for the numerical bound.
 
 Developed by Codex (GPT-6) for the GitHub contributor felixboenkost-droid. Apache-2.0 as in the repository.
+
+## A separate graph-basis restriction
+
+[At least 26 occupied vectors in a particular binary graph basis](GraphSupport.md) gives a stronger support bound for a specific basis. That proof uses an exhaustive C++ calculation. The quinary vectors in this expansion can be arbitrary.
